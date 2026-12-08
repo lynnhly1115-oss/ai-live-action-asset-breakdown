@@ -90,7 +90,7 @@ Read [references/inventory-schema.md](references/inventory-schema.md), then crea
 Install this complete skill bundle in Hermes with:
 
 ```bash
-hermes skills install lynnhly1115-oss/lynnai-skills/ai-live-action-asset-breakdown --yes
+hermes skills install lynnhly1115-oss/ai-live-action-asset-breakdown --yes
 ```
 
 Resolve the directory containing this `SKILL.md`. Use [scripts/build_asset_workbook.py](scripts/build_asset_workbook.py), which loads [scripts/dependency_bootstrap.py](scripts/dependency_bootstrap.py) and [scripts/requirements.txt](scripts/requirements.txt). On first run, missing packages are installed from PyPI into the user's LynnAI cache; the Hermes environment and system Python are not modified.
